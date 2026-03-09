@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: credit_conveyor
+  datasource:
+    url: jdbc:postgresql://localhost:5432/mvp_db
+    username: postgresql
+    password: postgresql
+    driver-class-name: org.postgresql.Driver
